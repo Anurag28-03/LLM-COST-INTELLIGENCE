@@ -1,0 +1,10 @@
+node_modules\n.next\nout\n.env*\n!.env.example\ncoverage\nnode_modules/
+.next/
+.env*
+!.env.example
+coverage/
+out/
+dist/
+node_modules/ 
+.next/ 
+.env 

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin:0; background:#07111f; color:#e8eef7; font-family:Arial, Helvetica, sans-serif; }
+button,input,select,textarea { font:inherit; }
+.panel { background:#0d1b2b; border:1px solid #203449; border-radius:16px; }
+.muted { color:#91a4ba; }
+.accent { color:#56d6bd; }
+.btn { background:#56d6bd; color:#05201d; border-radius:10px; padding:11px 16px; font-weight:700; }
+.field { background:#071522; border:1px solid #294057; border-radius:9px; padding:10px; color:#e8eef7; width:100%; }
